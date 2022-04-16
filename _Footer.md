@@ -1,6 +1,3 @@
-**Xilinx Wiki**<br/>
-https://xilinx-wiki.atlassian.net/wiki/spaces/A/overview?homepageId=18844350
-
 **MPSoC PS and PL Ethernet Example Projects**<br/>
 https://xilinx-wiki.atlassian.net/wiki/spaces/A/pages/478937213/MPSoC+PS+and+PL+Ethernet+Example+Projects
 
